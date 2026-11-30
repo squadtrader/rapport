@@ -70,3 +70,59 @@ Source: meti.go.jp
 tables
 ================================================================================
 
+================================================================================
+[2026-11-30 10:03 UTC] Italian consumer prices (provisional data) - November 2026  (impact: low)
+URL: https://www.forexfactory.com/news/1439378-italian-consumer-prices-provisional-data-november-2026
+Source: istat.it
+--------------------------------------------------------------------------------
+According to preliminary estimates, in November 2026 the Italian consumer price index for the whole nation (NIC) was -0.3% compared with the previous month and +5.5% on annual basis (the same as in October). The stabilization of the growth on annual basis of All-item index underlies contrasting trends: the prices of Regulated energy products (from +61.6% to ...
+================================================================================
+
+================================================================================
+[2026-11-30 09:32 UTC] UK Money and Credit - October 2026  (impact: low)
+URL: https://www.forexfactory.com/news/1439376-uk-money-and-credit-october-2026
+Source: bankofengland.co.uk
+--------------------------------------------------------------------------------
+Net borrowing of mortgage debt by individuals increased to £4.0 billion in October, from £3.8 billion in September, below the previous 6-month average of £4.4 billion. Net mortgage approvals for house purchases increased to 54,400 in October from 53,700 in September, below an average of around 57,400 over the previous six months. Approvals for remortgaging ...
+================================================================================
+
+================================================================================
+[2026-11-30 08:03 UTC] Swiss KOF Economic Barometer declines, yet outlook remains steady  (impact: low)
+URL: https://www.forexfactory.com/news/1439371-swiss-kof-economic-barometer-declines-yet-outlook-remains
+Source: kof.ethz.ch
+--------------------------------------------------------------------------------
+In November, the KOF Economic Barometer decreases by 1.5 points to a value of 106.1. Among the production side indicator bundles included in the KOF Economic Barometer, the decline is indicated particularly by the manufacturing indicators as well as the indicators for other services. On the demand side, both the indicator bundles for private consumption and ...
+================================================================================
+
+================================================================================
+[2026-11-30 07:18 UTC] German retail sales in October 2026 were 0.5% higher in real terms than in the previous month  (impact: low)
+URL: https://www.forexfactory.com/news/1439366-german-retail-sales-in-october-2026-were-05
+Source: destatis.de
+--------------------------------------------------------------------------------
+According to preliminary figures from the Federal Statistical Office (Destatis), retail sales in Germany rose by 0.5% in real terms (price-adjusted) and by 0.2% in nominal terms (not price-adjusted) in October 2026 compared to September 2026, after adjusting for calendar and seasonal effects. Compared to the same month of the previous year, October 2025, ...
+================================================================================
+
+================================================================================
+[2026-11-30 07:18 UTC] German import prices in October 2026: +12.2% on October 2025  (impact: low)
+URL: https://www.forexfactory.com/news/1439364-german-import-prices-in-october-2026-122-on
+Source: destatis.de
+--------------------------------------------------------------------------------
+Import prices were 12.2% higher in October 2026 than in October 2025. This was the largest year-on-year increase recorded since November 2022 (+12.3% on November 2021). Compared with the same month a year earlier, the rate of change was +10.4% in September 2026, and +8.3% in August 2026. The Federal Statistical Office (Destatis) also reports that import ...
+================================================================================
+
+================================================================================
+[2026-11-30 05:18 UTC] BoJ Governor Ueda: we are communicating closely through various channels on future rate hikes  (impact: low)
+URL: https://www.forexfactory.com/news/1439360-boj-governor-ueda-we-are-communicating-closely-through
+Source: @financialjuice
+--------------------------------------------------------------------------------
+BoJ Governor Ueda: we are communicating closely through various channels on future rate hikesBoJ governor Ueda: reviewing multiple data to assess impact of past rate increases on economy including surveys of smaller companiesBoJ Governor Ueda: we will assess how far policy rate is from neutral by monitoring survey results and dataBoJ Governor Ueda: data since previous meeting in October show inflation roughly in line with forecastBoJ Governor Ueda: immediate risk of core inflation, inflation expectations rising sharply not high
+================================================================================
+
+================================================================================
+[2026-11-30 02:18 UTC] China’s factory activity expectedly contracts for a second month in November  (impact: low)
+URL: https://www.forexfactory.com/news/1439332-chinas-factory-activity-expectedly-contracts-for-a-second
+Source: cnbc.com
+--------------------------------------------------------------------------------
+China’s factory activity contracted for a second straight month in November, as weak domestic demand and elevated production costs weighed on manufacturers despite resilient export growth. The official manufacturing purchasing managers’ index came in at 49.4, improving from 49.3 in October, National Bureau of Statistics data showed Monday, in line with ...
+================================================================================
+
