@@ -278,3 +278,453 @@ More comments from Silk may follow as the media conference continues.
 Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
 ================================================================================
 
+================================================================================
+[2026-12-09 22:13 UTC] All 70 economists expect a BOJ hike this month, but dovish board picks could slow 2027
+URL: https://investinglive.com/central-banks/all-70-economists-expect-a-boj-hike-this-month-but-dovish-board-picks-could-slow-2027/
+Tags: BOJ
+--------------------------------------------------------------------------------
+Summary
+
+All 70 economists in a Reuters poll expect the BOJ to hike to 1.5% at its Dec 17-18 meeting, with most seeing 1.75% by end-March and a median 2% by end-2027. Dovish successors to two hawkish board members could slow that path next year.
+
+A December hike is fully expected, so the yen's reaction will depend more on Governor Ueda's guidance than on the move itself. With the Fed expected to keep raising rates, the gap in rate differentials still favours the dollar, and the yen's move back above 160 shows quarterly BOJ hikes alone may not be enough to turn it around. The higher end-2027 median gives some support at the longer end of the yen curve and for JGB yields, but the prospect of dovish board appointments in July adds a political risk premium. Intervention risk remains a factor near recent lows, given the large sums already spent this year.
+
+Economists are unanimous that the BOJ hikes this month and see 2% by end-2027, but a weak yen and a possible dovish shift on the board in July leave the longer path open to question.
+
+All 70 economists in a December 1-9 Reuters poll expect a 25bp BOJ hike to 1.5% at the December 17-18 meeting
+
+47 of 65 see another hike to 1.75% by end-March; the end-2027 median rises to 2% from 1.75%
+
+The yen is back above 160 per dollar after a four-month low near 161.5; around $168bn has been spent on support this year
+
+Hawkish board members Takata and Tamura leave on July 23; nearly 60% of economists expect dovish successors
+
+Just over half say dovish replacements would impede further hikes
+
+PM Takaichi's government is seen unlikely to resist gradual hikes, though some economists remain sceptical
+
+The Bank of Japan is expected to raise interest rates this month and keep going next year, according to a Reuters poll that found unanimous support among economists for a December move.
+
+All 70 economists surveyed between December 1 and 9 expect the BOJ to lift its policy rate by 25 basis points to 1.5% at its December 17-18 meeting, three months after its previous increase. Governor Kazuo Ueda signalled a strong chance of a December hike in a speech late last month. Economists said financial conditions have not tightened noticeably and that the economy should cope with higher rates, at least in the near term. The bank is expected to look past an unexpected economic contraction last quarter, although with rates already at a 31-year high it is under pressure to protect growth as well.
+
+A December hike would keep the BOJ on a once-a-quarter pace, faster than the six-to-12-month gaps earlier in the cycle, partly to support a yen that has faced repeated selling. That support has its limits. The yen has slid back above 160 per dollar and touched a four-month low near 161.5 last week. That suggests currency traders doubt the BOJ can tighten fast enough to keep up with a Fed that markets expect to keep raising rates. Japanese authorities have spent around $168 billion defending the yen this year.
+
+Further out, 47 of 65 economists see another quarter-point rise to 1.75% by end-March. The median forecast now puts the policy rate at 2% by the end of 2027, up from 1.75% in November's poll, and the share of respondents seeing a 2% terminal rate rose to over 40% from 32%. Reuters also reported, citing people familiar with the matter, that the BOJ expects price pressures to build next year, although the bank is reluctant to speed up and hike again in January.
+
+The bigger question for 2027 is the board itself. The terms of hawkish members Hajime Takata and Naoki Tamura end on July 23, and nearly 60% of economists expect both successors to be dovish. Just over half said that would hold back further hikes. One economist said that with four doves on the nine-member board, support for continued tightening would likely fade even without a dovish majority, which gives core members a reason to move before July.
+
+Prime Minister Sanae Takaichi's government is unlikely to resist gradual hikes, sources told Reuters. Still, some economists remain sceptical, given that she previously appointed two board members who dissented against rate increases.
+
+For now, the hike looks locked in. The risk for yen bulls is that the BOJ's quarterly pace may not be enough to close the gap with an increasingly hawkish Fed.
+
+Following next week's meeting will the 'Summary' to take us into new year celebrations:
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-09 16:54 UTC] Atlanta Fed GDPNow falls to 1.6% from 3.1% for the fourth quarter
+URL: https://investinglive.com/central-banks/atlanta-fed-gdpnow-falls-to-1-6-from-3-1-for-the-fourth-quarter/
+Tags: Fed
+--------------------------------------------------------------------------------
+Summary
+
+Slower estimates for consumer spending and private investment, along with a larger drag from net exports, pulled the growth estimate lower.
+
+The Atlanta Fed’s GDPNow estimate for fourth-quarter real GDP growth fell to 1.6% on December 8 from 3.1% on December 1. That’s a 1.5 percentage point drop in a week. Both figures are seasonally adjusted annual rates.
+
+Real consumer spending growth fell to 2.5% from 3.3%.
+
+Real gross private domestic investment growth fell to 11.1% from 15.6%.
+
+The estimated change in the contribution from net exports fell to −2.33 percentage points from −2.15 percentage points.
+
+Consumer spending is the number I’d keep an eye on. It’s the largest piece of GDP, and the model still has it growing at a 2.5% annualized pace. The question is whether that estimate holds as more data come in. Private investment is still projected to grow at a double-digit pace, but the model is counting on less of a lift from that side of the economy than it was a week ago.
+
+GDPNow is a running estimate that moves as new data come in. The next update was scheduled for Wednesday, December 9.
+
+The Fed is widely expected to raise rates by 25 basis points today, taking the target range to 4.00%–4.25%. The decision and new dot plot are due at 2:00 p.m. ET, followed by Chair Kevin Warsh at 2:30 p.m. ET. The question for traders is whether the Fed signals another hike early in 2027 or gives itself room to wait.
+
+That’s where GDPNow comes in. The Atlanta Fed’s model cut its fourth-quarter growth estimate to 1.6% from 3.1% in a week. Net exports were a bigger drag, but the part I’d focus on is domestic demand. The model marked down both consumer spending and private investment. If that softer trend holds, it gives the Fed a reason to be more patient after today, even with inflation still elevated. GDPNow is a running estimate for the current quarter. The dot plot reflects where officials think rates need to go from here.
+
+For traders, the two-year yield is the barometer I’d watch. If Warsh keeps a follow-up hike firmly on the table, yields and the dollar could find support. If he puts more weight on slowing demand and signals room to wait, both could come under pressure even after a hike. The 2 year is trading at 4.779% currently. That is down 4.4 basis points.The expectation for a Fed hike is 95%. The expectation for another 25 BP hike in January  is 67%.
+
+Tomorrow the CPI headline is expected to fall by -0.1% and the core is expected to rise 0.2%.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-09 14:45 UTC] Bank of Canada hike rates by 25 basis points, as expected
+URL: https://investinglive.com/central-banks/bank-of-canada-hike-rates-by-25-basis-points-as-expected/
+Tags: BOC
+--------------------------------------------------------------------------------
+Summary
+
+Highlights of the Bank of Canada rate decision
+
+Prior was 2.50%
+
+Lower energy prices have improved the near-term outlook for inflation
+
+Elevated producer and import price inflation are expected to put upward pressure on consumer prices in the months ahead
+
+There are no fresh forecasts with this decision
+
+Canada’s economy grew by 2.2% in the third quarter, in line with the Bank’s projection
+
+Global economic growth remains resilient
+
+The big headline from the statement is that the prior statement said "there could be a need to increase the policy rate further" and that's not in the latest statement. Instead, it says "this removes the monetary policy stimulus that the economy previously needed and reduces the risk that cost pressures spread broadly and become persistent inflation". This basically is the Bank of Canada saying they're now neutral and that might be good enough but that it will depend on what happens next. Here is how they frame it:
+
+In response, the loonie is lower. That is certainly the right take as the market was pricing in a 34% chance of another hike in January and it looks like the BOC will want to take more time to sift through the data.
+
+It's notable that they are upbeat on growth.
+
+Taking into account upward revisions to the national accounts for the first half of the year, Canada’s economy grew at a pace of 2.4% in the first three quarters of 2026, well above previous estimates. This suggests there is less slack in the economy than had been assessed. Economic growth is likely to slow in the fourth quarter as exports are dragged down by new US tariffs. The Bank still expects growth to pick up early next year.
+
+Ahead of the decision, the market was pricing in a total of 75 basis points in the year ahead (including today's hike). The Canadian dollar traded at 1.4220 ahead of the announcement and is now at 1.4272.
+
+Economic data since the October 28 rate hike has been relatively strong. Canadian GDP grew at a 2.2% annualized pace in the third quarter while Friday's employment report showed a gain of 24,000 jobs and a decline in the unemployment rate to 6.4%.
+
+Headline inflation remained at 3.1% in October, just above the upper end of the Bank of Canada's target range, though much of that was driven by higher energy prices. Core measures of inflation have remained closer to 2% so there is an arguement for the BOC to pause from here. Housing is also in the dumps so that could sway policymakers in 2027.
+
+The big question for the Canadian dollar is whether the Bank of Canada sees this as a sufficient recalibration of monetary policy or the beginning of a more sustained tightening cycle. In particular, the market will be looking for signs of concern about higher energy costs filtering through to broader consumer prices.
+
+Macklem and Rogers will hold a press conference at 10:30 am ET. The Canadian dollar faces a second major central bank decision later today with the Federal Reserve announcement at 2 pm ET.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-09 12:56 UTC] BoC Preview: Second consecutive hike is widely expected as focus shifts to Macklem's guidance
+URL: https://investinglive.com/central-banks/boc-preview-second-consecutive-hike-is-widely-expected-as-focus-shifts-to-macklem-s-guidance/
+Tags: BOC
+--------------------------------------------------------------------------------
+Summary
+
+The Bank of Canada is widely expected to deliver a second consecutive 25 bps hike to 2.75% today. The markets are pricing in two more rate hikes in 2027. The main focus will be on Macklem's guidance, with any hints of a pause likely weighing on the CAD, while signals of another consecutive hike providing support. A surprise hold would trigger a sharp CAD selloff. However, the FOMC decision later today could overshadow the BoC, with stretched positioning leaving USD/CAD risks tilted to the downside unless the Fed delivers a hawkish surprise.
+
+The Bank of Canada is widely expected to raise its overnight rate by 25 bps, from 2.50% to 2.75%. It would be the second straight hike. The central bank wants to stop higher energy costs from spreading into broader prices, despite limited signs of this in the underlying inflation data. Keep in mind that today's hike would bring the policy rate to the midpoint of the Bank's estimated 2.25%–3.25% neutral range. We won't get new macroeconomic forecasts at this meeting, so any guidance will come from Macklem's press conference.
+
+The decision itself is widely priced in, so the tone is what will matter the most. A hike with a hawkish message is the consensus, with markets pricing in two more rate hikes in 2027. The BoC is expected to repeat that more increases may be needed. If Macklem hints at a pause, the short end of the curve could ease and the Canadian dollar will likely lose ground. Conversely, a more hawkish tone that signals another straight hike could give the CAD a short-term boost.
+
+A rate hold is the main surprise risk because in the prior meeting the vote was 6–3 in favor of hiking, so the council was not unanimous. The strong November jobs report has likely reinforced the case for another hike though.  A hold would obviously send the CAD sharply lower.
+
+Keep in mind that we also have the FOMC decision later today which can easily overshadow the BoC's effect on CAD if there's no major surprise. Given the overstretched positioning, the risks for USD/CAD are likely to the downside unless the Fed delivers a hawkish surprise.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-09 15:50 UTC] BOC's Macklem: We are in neutral and neutral is a good place to be
+URL: https://investinglive.com/central-banks/boc-s-macklem-we-are-in-neutral-and-neutral-is-a-good-place-to-be/
+Tags: BOC
+--------------------------------------------------------------------------------
+Summary
+
+Comments from the Bank of Canada Governor
+
+The outlook has improved with oil prices lower and the economy doing better
+
+There are still a lot of risks
+
+Between now and our next meeting, we're going to get a lot more information
+
+Cites Iran war, trade negotiations, two CPI releases
+
+It sounds like he still wants to keep a rate hike on the table for January.
+
+We think mon pol is well positioned but we're going to get a lot more information
+
+We will take our decisions one at a time
+
+We do expect to see some moderation in consumption growth
+
+Businesses acknowledge they will be passing through more next year than they did this year
+
+We took historical revisions of GDP into account when deciding what to do
+
+There was a clear consensus to hike rates
+
+USD/CAD was last up 35 pips to 1.4283.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-09 19:37 UTC] Fed's Warsh: Business fixed investment is expanding at a remarkable pace
+URL: https://investinglive.com/central-banks/fed-s-warsh-business-fixed-investment-is-expanding-at-a-remarkable-pace/
+Tags: Fed
+--------------------------------------------------------------------------------
+Summary
+
+Comments from the Fed Chairman in the post-FOMC press conference
+
+Q4 appears to be quite strong
+
+Inflation is too high
+
+Economy has some supply and demand imbalances
+
+Payroll gains consistent with modest labor force growth
+
+52% of PCE components are above 3%
+
+The US dollar is rapidly giving back gains.
+
+Says he would be hard-pressed to characterize mon pol as tight
+
+Forward-looking market-based measures of inflation have moved in the right direction
+
+Other major central banks appear to be making decisions similar to ours
+
+I would say people who say the Fed is behind the curve are wrong
+
+Says he didn't receive an email from Trump
+================================================================================
+
+================================================================================
+[2026-12-09 19:00 UTC] Federal Reserve rate decision: A 25 basis point rate hike and hawkish forecasts
+URL: https://investinglive.com/central-banks/federal-reserve-rate-decision/
+Tags: Fed
+--------------------------------------------------------------------------------
+Summary
+
+The Fed hikes rates to 4.00-4.25%, as expected
+
+Unanimous decision
+
+Prior was 3.75-4.00%
+
+The market was fully priced for a rate hike with a slight chance of 50 basis points
+
+Ahead of the decision, the market had priced in 84 bps of hikes through September 2027
+
+USD/JPY traded at 161.25 before the announcement and quickly to 161.58 afterwards
+
+There was talk of the dots showing just one more hike but the Fed was almost evenly divided between two more hikes and three more hikes, though one individual put down 50 basis points in cuts.
+
+2027 now 4.6 vs 4.1% prior
+
+2028 vs 4.1% vs 3.9% prior
+
+Longer run: 3.4% vs 3.2% prior
+
+All 93 economists in the Reuters poll expected 25 bps but the surprise here are the dots, which are hawkish and have led to a US dollar bid and selling in stocks. The S&P 500 is down 0.6% and at a session low.
+
+The case for a hawkish shift came from October CPI. Core rose 0.3% m/m, the level Governor Waller had set as his threshold for 50 bps. Since then he has said the Fed should either hike by 50 bps or use its communications to signal a tougher stance. Cook and Logan were seen as the most likely members to join him in a hawkish dissent but that didn't happen as the decision was unanimous. Bowman was at the dovish end, arguing that tighter financial conditions are already doing some of the work and she is a decent bet for the 50 bps cut forecast in the dots.
+
+Most of the data since then has been softer. PPI missed expectations, and November nonfarm payrolls fell 6k, with 78k in downward revisions over the prior two months. Unemployment slipped to 4.0%, but only because participation fell.
+
+November CPI is due tomorrow morning and this will have traders thinking the Fed saw core numbers that were hot.
+
+Chair Warsh has avoided forward guidance since he took over and hasn't submitted his own dot in the past two SEP rounds. Some members of the committee have openly questioned that approach. The October minutes showed a few hikers would have accepted a hold if markets clearly understood that more tightening was coming.
+
+The FOMC press conference begins at 2:30 pm ET.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-09 18:25 UTC] Final thoughts before the FOMC decision at 2 pm ET
+URL: https://investinglive.com/central-banks/final-thoughts-before-the-fomc-decision-at-2-pm-et/
+Tags: Fed
+--------------------------------------------------------------------------------
+Summary
+
+What to look for
+
+The Bank of Canada added an interesting wrinkle today as indicated it was back at neutral and not in a rush to hike again. That immediately led to some Canadian dollar selling and sparked the imagination of Fed watchers. The BOC leaned heavily on falling oil prices and that could be a path for the Fed to indicate more patience than the market is pricing in.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-09 19:05 UTC] FOMC dot plot and economic projections for December 2026
+URL: https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/
+Tags: Fed
+--------------------------------------------------------------------------------
+Summary
+
+The projections for GDP, employment, inflation and the rate outlook.
+
+Fed sees 2 more hikes in 2027
+
+The Fed raised the target range by 25 basis points to 4.00%–4.25%, as expected. The vote was 12–0. The bigger move was in the dots. The median fed funds rate for the end of 2027 rose to 4.6% from 4.1% in September. From the new 4.125% midpoint, that’s another 50 basis points of tightening, or two quarter-point hikes.Federal Reserve issues FOMC statement
+
+The 2027 dots shift higher
+
+In September, the median pointed to a flat rate path through 2027. Now 17 of 18 Fed officials see rates ending next year above the new midpoint. Nine are at 4.625% (2 hikes), eight are at 4.875% (3 hikes) and one is at 3.625% (50 bp of cuts). So nearly half see the equivalent of three more quarter-point hikes by the end of 2027.
+
+The median eases to 4.1% in 2028, up from 3.9% in September, and then to 3.6% in 2029, unchanged from September. The longer-run median also moved higher to 3.4% from 3.2%.
+
+Stronger growth and firmer core inflation in 2027
+
+Real GDP growth rises to 2.9% from 2.3% for 2026 and to 2.5% from 2.4% for 2027.
+
+Unemployment holds at 4.1% for 2026 and ticks up to 4.2% from 4.1% for 2027.
+
+Headline PCE inflation holds at 3.7% for 2026 and rises to 2.4% from 2.3% for 2027.
+
+Core PCE inflation slips to 3.3% from 3.4% for 2026 but rises to 2.7% from 2.5% for 2027 and to 2.3% from 2.2% for 2028.
+
+The core inflation numbers are worth a closer look. The 2026 forecast came down a tenth, but the 2027 and 2028 forecasts went up. Add stronger projected growth, and you can see why officials see more work to do next year.
+
+The 2-year yield is the barometer
+
+The 2-year yield moved from 4.8111% before the decision to 4.8342%, up 2.3 basis points, and flipped from lower to higher on the day. The 10-year rose 0.8 basis points to 4.9834% and remained lower on the day. The bigger move at the front end narrowed the 2s10s spread from 16.4 to 14.9 basis points.
+
+Stocks gave up ground from their pre-Fed levels. The Dow fell 159 points to 50,529.06, the S&P 500 fell 17 points to 7,227.31 and the Nasdaq Composite fell 44 points to 23,958.48. The Russell 2000 went from up 0.36% on the day to down 0.06%. The Nasdaq 100 gave back about 42 points but was still up 0.09% on the day.
+
+UPDATE: Stocks are now taking on more heat to the downside with Dow now down -0.81%, the S&P -0.78% and the Nasdaq composite down -0.73%. The Nasdaq 100 is down -0.37% at 2:11 PM ET
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-09 08:56 UTC] FOMC Preview: Forget the rate hike, this is what the market will focus on
+URL: https://investinglive.com/central-banks/fomc-preview-forget-the-rate-hike-this-is-what-the-market-will-focus-on/
+Tags: Fed
+--------------------------------------------------------------------------------
+Summary
+
+The Fed is widely expected to deliver a 25 bps rate hike to 4.00%-4.25%, with Waller dissenting in favour of a 50 bps increase. The main focus will be on the Dot Plot, which is expected to signal at least one further hike in 2027, and Warsh's press conference.
+
+The Fed is widely expected to raise interest rates by 25 bps today, taking the Fed funds  range to 4.00%-4.25%. The statement is expected to show an 11-1 vote split, with Waller dissenting in favour of a larger 50 bps increase. The main focus will be on the  Dot Plot, which is expected to show one additional rate hike in 2027, and Fed Chair Warsh's press conference for clues about the timing of the next move and the characterisation of financial conditions. Markets are already pricing in two more rate hikes in 2027, with a good chance of a third one.
+
+Statement
+
+The statement is expected to acknowledge robust growth and the fall in the unemployment rate, with inflation still characterised as "elevated". The vote split is expected to be 11-1, with Waller dissenting in favour of a larger 50 bps hike. There's also the possibility of Cook and/or Hammack voting for a 50 bps increase. Keep in mind that Waller has also said that he would back a smaller 25 bps hike if it came with a signal of another increase in January. If there's an acknowledgment of tighter financial conditions or a hint to AI-related weakness, it could be taken as a less hawkish signal.
+
+Unanimous vote in favour of 25 bps hike (though it could also signal a January hike hint from Warsh) - slightly dovish
+
+Mention of AI-related weakness and tighter conditions - slightly dovish
+
+More than three members voting for 50 bps hike - hawkish
+
+50 bps hike - very hawkish
+
+Dot Plot and Economic Projections
+
+The Dot Plot will be the main focus. The expectations are split between one or two rate hikes in 2027, with one hike being taken as dovish and two as hawkish. Three or more would be a strong hawkish signal and almost certainly trigger a severe risk-off sentiment, with the stock market getting smashed lower, the US dollar extending the gains and the yield curve flattening further.
+
+The updated Summary of Economic Projections (SEP) is expected to show relatively limited changes to the economic outlook. Growth and unemployment forecasts are likely to remain mostly steady, reflecting the resilience of economic activity and employment. Inflation projections are likely to remain elevated. Upward revisions to inflation forecasts would strengthen the hawkish interpretation of the decision, although the projections shouldn't be the main market-mover.
+
+three rate hikes in 2027 - very hawkish
+
+two rate hikes in 2027 - hawkish
+
+Press Conference
+
+Although Warsh is unlikely to explicitly signal the timing of the next move, markets will look for clues about how the Fed intends to assess incoming inflation data. Two additional CPI reports will be available before the January meeting, and sustained monthly core inflation readings around 0.3% would  strengthen the case for further hikes. A January move would represent a back-to-back increase and potentially bring forward the pace of tightening relative to the quarterly pace currently expected. An explicit signal of a January hike could be taken as a hawkish surprise given Warsh's reluctance to give forward guidance.
+
+Another key focus will be the assessment of financial conditions following the recent weakness in AI-related equities and broader stock market weakness. At the previous meeting, Warsh acknowledged that financial conditions had become tighter  but said he was unwilling to describe them as tight. Since then, equity market weakness, some deterioration in credit spreads and a stronger US dollar have added to the tightening in financial conditions.
+
+If he describes financial conditions as being still relatively loose that would be taken as a hawkish surprise and likely trigger another selloff in the stock market. On the other hand, an acknowledgement that financial conditions have tightened significantly could be taken as dovish and might trigger a relief rally. It goes without saying that this will have to be paired with the dot plot and vote split, as the Board remains the most important signal.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-09 18:00 UTC] For reference: The FOMC statement from October 28, 2026
+URL: https://investinglive.com/central-banks/for-reference-the-fomc-statement-from-october-28-2026/
+Tags: Fed
+--------------------------------------------------------------------------------
+Summary
+
+Here was the statement from the October rate hike
+
+It's always good practice to review the FOMC statement one last time before the new one is issued. In the Warsh era, the signals in the statement have been minimal but that could change at any time:
+
+Federal Reserve issues FOMC statement
+
+The Federal Open Market Committee approved the following statement for release by a 10 – 2 vote:
+
+The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system.
+
+Economic activity is expanding at a strong pace. While uncertainty remains elevated owing, in part, to geopolitical developments, domestic spending has been resilient. Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce, and the unemployment rate has changed little.
+
+Inflation remains elevated. The accumulation of more information will help the Committee determine the policy stance appropriateto ensure a timely return of inflation to the Committee's 2 percent goal. The Committee will deliver price stability.
+
+Voting against the monetary policy action were Lisa D. Cook and Beth M. Hammack, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-09 14:45 UTC] The full statement from the December 2026 Bank of Canada rate decision
+URL: https://investinglive.com/central-banks/the-full-statement-from-the-december-2026-bank-of-canada-rate-decision/
+Tags: USDCAD
+--------------------------------------------------------------------------------
+Summary
+
+The Bank of Canada raises rates by 25 basis points to 2.75%. The full statement from the BOC.
+
+The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.
+
+Global economic growth remains resilient. Since the time of the Bank’s OctoberMonetary Policy Report(MPR), US economic activity has been stronger than expected, supported by robust consumer spending and AI investment. Inflation in the United States remains elevated. In the euro area, domestic demand has held up while lower energy prices have taken some pressure off inflation. While economic growth in China has picked up in recent months, domestic demand remains weak.
+
+Global financial conditions have tightened modestly since October. Sovereign bond yields have been volatile and spreads on corporate bonds have widened. Equity prices are down as markets reassess valuations in AI-related stocks. The Canadian dollar and most other currencies have depreciated against a strong US dollar.
+
+Canada’s economy grew by 2.2% in the third quarter, in line with the Bank’s projection. Domestic demand was solid, with healthy consumption growth and higher government spending. Residential investment picked up but overall housing activity was still subdued. Following several months of weakness, employment rose in November, boosted by hiring in the private sector. The unemployment rate remains around 6½%.
+
+Taking into account upward revisions to the national accounts for the first half of the year, Canada’s economy grew at a pace of 2.4% in the first three quarters of 2026, well above previous estimates. This suggests there is less slack in the economy than had been assessed. Economic growth is likely to slow in the fourth quarter as exports are dragged down by new US tariffs. The Bank still expects growth to pick up early next year.
+
+CPI inflation was 3.1% in October, broadly as expected at the time of the October MPR. Excluding gasoline, inflation was 2.2% and measures of core inflation were little changed. Lower energy prices have improved the near-term outlook for inflation. At the same time, elevated producer and import price inflation are expected to put upward pressure on consumer prices in the months ahead.
+
+The economy has proven resilient while inflation is too high and cost pressures are still elevated. In this context, Governing Council decided to increase the policy rate by a further 25 basis points. This removes the monetary policy stimulus that the economy previously needed and reduces the risk that cost pressures spread broadly and become persistent inflation. Important uncertainties remain about trade, developments in the Middle East, and how businesses will respond to higher costs. The future path of the policy rate will be guided by the implications of incoming economic data for the outlook for growth and inflation and our assessment of the risks. The Bank remains committed to maintaining Canadians’ confidence in price stability.
+
+A summary of the Opening Remarks from Gov Tiff Macklem
+
+The second straight increase removes the stimulus put in place at the start of the trade conflict as stronger growth leaves less slack in the economy.
+
+In opening remarks following the policy decision, the Bank of Canada governor outlined why Governing Council raised rates and what will guide its next move.
+
+Future rate decisions will depend on what incoming data mean for growth and inflation, and how Governing Council assesses the risks.
+
+At 2.75%, the policy rate is at the midpoint of the Bank’s neutral range. Uncertainty remains around trade, the Middle East and how businesses respond to higher costs.
+
+Lower energy prices have reduced inflation risks, but inflation remains too high and cost pressures are elevated.
+
+Businesses have largely absorbed higher input costs so far. The Bank expects more of those costs to reach consumers over the next year, though the timing and size of the pass-through are uncertain.
+
+Elevated energy prices, trade restrictions, the AI buildout and a weaker Canadian dollar have pushed up producer and import prices.
+
+October CPI inflation was 3.1%. Excluding gasoline, inflation was 2.2%, and core measures were little changed.
+
+Growth is likely to slow in the fourth quarter as new US tariffs weigh on exports. The Bank expects growth to pick up again next year as exports recover and investment strengthens.
+
+Upward revisions put growth at a 2.4% pace over the first three quarters of 2026, well above earlier estimates and a sign that there is less slack than the Bank thought.
+
+The economy grew 2.2% in the third quarter, in line with the Bank’s projection. Private-sector hiring lifted employment in November, while unemployment remained around 6.5%.
+
+Analysis
+
+The tone is more hawkish on inflation but measured on the next move. The CAD is weakening on the BOC view that they want to take more time to sift through the data.  For this decision, the Bank had enough evidence to take out the remaining stimulus. Growth was stronger than previously thought, and with less slack in the economy, businesses may have more room to pass higher costs on to consumers. At 2.75%, the Bank sees policy as neutral and has room to assess how that plays out.
+
+The USDCAD moved lower and then snapped back to the upside. The price is back above the 100/200 hour MAs at 1.4247 to 1.4252. Stay above is more bullish. The price did not get above the high from yesterday and is still below the topside of the "Red Box" that has confined the range since November 24.  Getting above that area (above 1.42986 - call it 1.4300) would be more bullish technically.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-09 19:01 UTC] The full statement from the December 2026 Fed Decision.
+URL: https://investinglive.com/central-banks/the-full-statement-from-the-december-2026-fed-decision/
+Tags: Fed
+--------------------------------------------------------------------------------
+Summary
+
+The Fed raises rates by 25 basis points to 4% to 4.25%
+
+The Federal Open Market Committee approved the following statement for release by a 12-0 vote:
+
+The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system.
+
+Economic activity is expanding at a strong pace. While uncertainty remains elevated owing, in part, to geopolitical developments, domestic spending has been resilient. Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce, and the unemployment rate has changed little.
+
+Inflation remains elevated. Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal. The Committee will deliver price stability.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
