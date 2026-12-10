@@ -728,3 +728,585 @@ Inflation remains elevated. Today's policy action will help support a timely ret
 Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
 ================================================================================
 
+================================================================================
+[2026-12-10 02:05 UTC] Apollo's Slok: the Fed is fighting the wrong battle, with 6 signs AI capex is cooling
+URL: https://investinglive.com/central-banks/apollo-s-slok-the-fed-is-fighting-the-wrong-battle-with-6-signs-ai-capex-is-cooling/
+Tags: Fed
+--------------------------------------------------------------------------------
+Summary
+
+Apollo's Torsten Slok says Fed hikes do little to slow AI investment, which is driving activity while rate-sensitive sectors cool. He cites 6 signs AI capex is set to moderate into 2027 and urges the Fed to watch them, not past inflation data.
+
+Slok's view supports the case that the Fed's projected 2027 hikes may not all be delivered. That favours short-dated Treasuries if AI investment visibly slows. For equities, his six warning signs are a checklist of risks for data centre builders, chip suppliers and the power and grid names that have ridden the AI capex boom. Widening hyperscaler credit spreads are the most measurable early signal. The argument also sharpens the split between rate-sensitive sectors, which have already absorbed higher rates, and AI-linked names, which may face their own correction for reasons unrelated to monetary policy.
+
+Apollo's Slok argues that rate hikes are hitting office towers, not data centres, and that the Fed should watch for an AI slowdown instead of tightening into one.
+
+Apollo's chief economist Torsten Slok said before Wednesday's decision that the Fed is targeting the wrong pressures
+
+Since 2022, rate-sensitive activity such as office construction has cooled while data centre building has surged
+
+Higher rates have done little to restrain AI-related investment, so further hikes would add limited restraint
+
+He cites six signs AI capex will moderate: Nvidia uncertainty, a possible blue wave, wider hyperscaler credit spreads, open-source models, scrutiny of AI returns, and power constraints
+
+He urges the Fed to focus on these forward-looking signals rather than backward-looking inflation
+
+The Fed hiked anyway and signalled two more moves in 2027
+
+Apollo Global Management's chief economist, Torsten Slok, argues that the Federal Reserve is aiming at the wrong target. In a note published on Wednesday, before the Fed raised rates, he said higher borrowing costs are doing little to slow the part of the economy that is actually running hot: investment in artificial intelligence.
+
+Two economies, one interest rate
+
+Since the Fed began tightening in 2022, traditional rate-sensitive activity has cooled while AI-related investment has accelerated sharply, Slok noted. Office construction has declined steadily, while data centre building has surged. Higher borrowing costs have held back interest-sensitive industries, but they have done little to restrain spending tied to AI.
+
+His conclusion is that further rate hikes would deliver only limited additional restraint on overall activity. Rather than leaning on backward-looking measures of elevated inflation, he argues, the Fed should focus on what is sustaining the AI boom and how long it is likely to last.
+
+Six signs AI capex is set to slow
+
+Slok pointed to several developments that suggest AI capital spending will moderate as 2027 approaches. They include uncertainty surrounding Nvidia, the political shift associated with a possible "blue wave" in Washington, and widening credit spreads for the big cloud and data centre operators known as hyperscalers. He also cited the growing role of open-source AI models, sharper scrutiny over whether AI revenue can justify current spending levels, and mounting constraints on power supply and grid capacity.
+
+The implication is that if AI investment slows, some of the pressure keeping growth and prices elevated could ease without further hikes.
+
+How it fits the wider debate
+
+The Fed went ahead and raised rates on Wednesday, signalling two more hikes in 2027. Slok's argument sits with a growing group of voices questioning that path. China's CICC said rate hikes are unlikely to curb AI-driven inflation, while other strategists have pointed to a possible peak in AI capex as a disinflationary force the Fed has yet to price in. Ahead of the meeting, Slok had also said it was no longer obvious that the Fed should be raising rates.
+
+What it means for investors
+
+The argument matters for two reasons. If AI spending slows, the companies building and supplying data centres, along with their lenders, face a tougher 2027, and the hyperscaler credit spreads Slok highlights are an early signal to watch. And if that slowdown cools the economy, the Fed's projected hikes may not all arrive, which would favour short-dated Treasuries.
+
+Signs to watch include hyperscaler capex guidance in upcoming earnings, credit spreads on AI-linked debt, power and grid bottlenecks, and any sign that AI revenue growth is falling short of spending.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-10 00:27 UTC] China's CICC says the Fed may be at 'peak hawkishness': 3 reasons it sees relief in 2027
+URL: https://investinglive.com/central-banks/china-s-cicc-says-the-fed-may-be-at-peak-hawkishness-3-reasons-it-sees-relief-in-2027/
+Tags: Fed
+--------------------------------------------------------------------------------
+Summary
+
+China's CICC says the Fed's two-hike guidance for 2027 may mark the 'peak of hawkishness', calling it option-like insurance. It sees oil, tariff and AI-driven inflation fading next year and argues balance sheet cuts suit better than big hikes.
+
+CICC's read adds a counterweight to the hawkish US bank calls after Wednesday's decision. If markets come round to the idea that the Fed's guidance is insurance rather than a firm path, front-end Treasury yields and the dollar could ease, which would help Asian currencies and emerging market assets. The argument rests heavily on oil: if energy prices fall in 2027 as CICC expects, inflation fades and hikes become less necessary, but a renewed jump in crude would undercut the thesis. CICC's warning about a widening K-shaped divergence also points to continued dispersion in equities, with AI-linked winners and rate-sensitive laggards moving further apart.
+
+CICC thinks the Fed is talking tougher than it will need to act, with the shocks driving inflation set to fade in 2027 and the balance sheet a better tightening tool than big rate hikes.
+
+CICC says the Fed's guidance after Wednesday's unanimous hike may represent the "peak of hawkishness"
+
+It sees the two-hike path for 2027 as option-like insurance and says statements matter more than actions for now
+
+Inflation is mainly driven by oil, tariffs and AI supply-demand mismatches, which CICC expects to fade in 2027
+
+Big rate hikes are unlikely to curb AI-driven inflation and may worsen K-shaped divergence
+
+Balance sheet reduction may be a more suitable tightening tool than rate hikes
+
+CICC is one of China's leading investment banks, founded in 1995, and listed in Hong Kong and Shanghai
+
+China International Capital Corporation says the Federal Reserve's latest guidance may mark the "peak of hawkishness". It's an early Chinese reading of Wednesday's rate decision, and a more relaxed one than the headline numbers suggest.
+
+The Fed raised rates by a quarter point in a unanimous 12-0 vote, and its dot plot points to two more hikes in 2027. CICC noted that Chair Kevin Warsh described high inflation as the "most unfair burden", a clear sign of a hawkish stance. But the bank argues that, for now, what the Fed says matters more than what it does. In its view, the guidance on further hikes works more like an option-style insurance policy than a firm commitment, which means it isn't necessarily bad news for markets.
+
+Three reasons for relief
+
+First, CICC sees today's inflation as driven mainly by external shocks: higher oil prices, tariffs and a mismatch between supply and demand linked to the AI buildout. It expects those pressures to fade in 2027, which would reduce the need for the Fed to deliver all of its projected hikes.
+
+Second, it argues that large rate hikes are a poor tool against AI-driven inflation. Raising rates sharply is unlikely to cool those price pressures and could instead deepen the K-shaped divergence in markets, where some sectors and households thrive while others fall behind.
+
+Third, CICC suggests that if the Fed needs to tighten further, shrinking its balance sheet may be a better option than raising rates aggressively.
+
+Who is CICC?
+
+China International Capital Corporation, known as CICC, is one of China's leading investment banks. Founded in 1995 as the country's first joint-venture investment bank, it is based in Beijing and listed in both Hong Kong and Shanghai. Investors follow its research closely as a guide to how China's financial establishment reads global markets, so its view of the Fed offers a useful window on thinking in Beijing.
+
+What to watch
+
+CICC's view sits at the dovish end of the reaction to Wednesday's decision. It contrasts with US banks such as JPMorgan and Bank of America, which expect back-to-back hikes in January and March. The first test is US consumer price data for November, due at 13:30 GMT (08:30 US Eastern time) on Thursday. A soft core reading would support CICC's argument that the hawkish peak has passed, while a hot one would strengthen the case for the Fed to keep going.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-09 23:21 UTC] Goldman Sachs sees a shallow Fed hiking cycle and 10-year Treasuries easing to 4.6% by end-2027
+URL: https://investinglive.com/central-banks/goldman-sachs-sees-a-shallow-fed-hiking-cycle-and-10-year-treasuries-easing-to-4-6-by-end-2027/
+Tags: Fed
+--------------------------------------------------------------------------------
+Summary
+
+Goldman Sachs Asset Management expects a shallow Fed hiking cycle and says markets price more tightening than it sees. It favours front-end Treasuries, sees 10-year yields easing to 4.6% by end-2027 and says the ECB could pivot to cuts by late 2027.
+
+Wednesday's hawkish hike makes GSAM's shallow-cycle call a test of who blinks first. If Fed officials follow through on the hawkish tone, front-end yields stay elevated and the bet that the Fed hikes less than priced will take longer to pay off. If incoming data softens, the front end has the most room to rally, which is where GSAM positions. For the dollar, the near-term path favours strength on hawkish expectations, while the yen's support rests on the BOJ continuing to hike. The long end remains hostage to supply, with AI-related corporate borrowing and government issuance competing for the same investors.
+
+GSAM is betting the Fed stops sooner than markets think, which makes short-dated Treasuries its preferred seat while the long end wrestles with heavy borrowing.
+
+GSAM expects a shallow Fed hiking cycle, with tighter financial conditions already doing some of the work
+
+It says markets price more tightening than it expects, and sees Fed, ECB and BoE rates staying below post-pandemic peaks
+
+Front-end Treasuries are its preferred position, offering near 10-year income with less rate risk
+
+Goldman Sachs Research sees the 10-year yield rangebound near term, then easing to 4.6% by end-2027
+
+The ECB could pivot to cuts by late 2027, while the BOJ keeps hiking gradually
+
+An energy shock pushing Brent to $120 or more is the main risk that would force central banks to keep hiking
+
+The Federal Reserve's hawkish rate hike on Wednesday is an early test of one of the central calls in Goldman Sachs Asset Management's 2027 outlook. Writing before the decision, the firm expects the Fed's hiking cycle to be shallow, and argues that markets already price in more tightening than it thinks will come.
+
+The Fed: a higher floor, not a long climb
+
+GSAM expects most major central banks to tighten modestly next year: enough to lean against inflation settling above last-cycle levels, but not enough to end the expansion. It sees US core inflation moderating by the end of 2027 as tariff and energy effects fade, though not back to pre-pandemic lows. A key reason it expects the Fed to stop early is that the recent tightening in financial conditions is already doing part of the job. GSAM also expects policy rates at the Fed, the ECB and the Bank of England to stay below their post-pandemic peaks.
+
+For bond investors, that view points to the front end. GSAM says short-dated Treasuries pay close to the income of the 10-year with less exposure to rising yields. They could also gain if the Fed hikes less than markets expect, and they offer protection in a growth scare. It sees this case most clearly in the US and the UK, and would add longer duration tactically as growth slows or inflation eases.
+
+The long end: competition for capital
+
+Goldman Sachs Research expects the 10-year Treasury yield to stay largely rangebound in the near term, then ease to 4.6% by the end of 2027 once it is clear the Fed has finished hiking. That would still be well above pre-pandemic levels, and GSAM expects real yields to stay elevated. Most of next year's return from Treasuries is likely to come from income rather than price gains. In GSAM's view, the main medium-term risk is that heavy borrowing pushes long-end yields higher again, as tech companies fund AI and governments fund defence and energy.
+
+Beyond the Fed
+
+GSAM sees the ECB as closer to its peak than most and says it could pivot to cuts by late 2027, because euro area borrowers rely heavily on bank lending and feel higher rates faster. The Bank of Japan remains the exception, raising rates step by step as it normalises policy.
+
+On currencies, GSAM expects the dollar to benefit near term from hawkish policy expectations and safe-haven demand, before softening somewhat over 2027. The euro could stay under pressure until the French elections. The yen should find more support as the BOJ keeps hiking, with cheap valuations and the threat of intervention limiting its downside.
+
+What could change the view
+
+The biggest threat to the shallow-cycle call is an energy shock. In GSAM's severe scenario, a renewed US-Iran escalation pushes Brent to $120 or more. Central banks could then be forced to keep hiking, long-end yields would rise, and stocks and bonds could fall together. After Wednesday's hawkish tone, the gap between the Fed's message and GSAM's view is the one to watch.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-09 23:40 UTC] Is Wall Street doing the Fed's job for it? Four views on tighter financial conditions
+URL: https://investinglive.com/central-banks/is-wall-street-doing-the-fed-s-job-for-it-four-views-on-tighter-financial-conditions/
+Tags: Fed
+--------------------------------------------------------------------------------
+Summary
+
+The Fed hiked to 4.00%-4.25% and signalled two more 2027 hikes, even though markets have already tightened conditions. Goldman's economists say that equals 3 to 4 hikes, but Warsh won't call conditions tight. Thursday's US CPI is the next test.
+
+How this debate is settled will shape most asset prices in early 2027. If the Fed keeps discounting the tightening that markets have already done, short-dated Treasury yields and the dollar have room to stay firm, and growth and tech stocks, which are most sensitive to borrowing costs, remain exposed. If inflation starts to cool as markets tighten, the case for two more hikes fades, front-end yields could fall and the dollar could ease, which would help emerging market currencies and gold. For retail investors, higher rates still mean better returns on cash and short-term savings, but more expensive credit cards and variable-rate loans.
+
+The Fed is acting as if markets haven't tightened anything, while Goldman reckons they have done the work of several hikes, and Thursday's inflation data is the first chance to see who is right.
+
+The Fed raised rates by 25bp to 4.00% to 4.25% on a unanimous vote; the median dot now shows two more hikes in 2027, and eight officials see three
+
+Before the meeting, Goldman's economists estimated this year's tightening in financial conditions equals three to four hikes
+
+GSAM's 2027 outlook, written before the decision, made a similar case for a shallow cycle
+
+Warsh said he would be hard pressed to call overall conditions tight, and one investment chief said the Fed isn't counting the tightening at all
+
+J.P. Morgan Wealth Management says the Fed has "marked to market" its hikes and can hold later
+
+US CPI at 13:30 GMT (08:30 ET) on Thursday is the first test; futures price about a 77% chance of a January hike
+
+The Federal Reserve raised interest rates on Wednesday and signalled more to come. The bigger question for markets is one the decision didn't settle: how much of the Fed's work have markets already done?
+
+What "financial conditions" means
+
+Financial conditions are a broad measure of how easy or hard it is for households and companies to borrow, spend and invest. They tighten when share prices fall, bond yields and borrowing costs rise, credit spreads widen and the dollar strengthens. Tighter conditions slow the economy in much the same way a rate hike does, which is why the Fed watches them closely.
+
+What the Fed did
+
+The Fed lifted its benchmark rate by a quarter point to a range of 4.00% to 4.25% in a unanimous 12-0 vote, its second hike this year. Its dot plot, the chart showing where each official expects rates to go, now has a median of 4.625% for the end of 2027. That implies two more quarter-point hikes, and eight of the 18 officials pencilled in three.
+
+The case that markets are doing some of the work
+
+Going into the meeting, Goldman Sachs economists estimated that this year's tightening in financial conditions matched the usual effect of three to four rate hikes. They expected the Fed to signal only one more hike. Goldman Sachs Asset Management made a similar argument in its 2027 outlook, written before the decision: it said the recent tightening was already doing some of the work, and pointed to a shallow hiking cycle. Deutsche Bank flagged the dilemma beforehand. The Fed wants tighter conditions, but markets have been volatile and conditions have already tightened since October.
+
+The case that they are not
+
+Chair Kevin Warsh said he would be hard pressed to describe overall financial conditions as tight, and the dots back him up. One investment chief said the committee has signed up to the market's full path of hikes despite November's tightening and lower energy prices, so it isn't counting that tightening as part of its work. On that view, long-term yields and the dollar stay firm.
+
+J.P. Morgan Wealth Management offered a middle reading. It said the Fed took the chance to "mark to market" future hikes while inflation is above target, noting that it is easier to stay on hold later than to add hikes and unsettle markets.
+
+What it means for investors
+
+For now, the Fed sits on the hawkish side. Short-term Treasury yields, savings rates and borrowing costs on credit cards and other variable-rate loans are likely to stay elevated, and a firm dollar weighs on the overseas earnings of US companies. If the market's tightening does turn out to be doing the job, inflation should cool faster than the Fed expects, and some of those 2027 hikes may never arrive.
+
+Another strategist suggested watching three signals: the 2-year Treasury yield, copper and diesel prices. In that view, a slowdown in AI data centre construction could add a disinflationary push that the Fed hasn't yet allowed for.
+
+The first test is US consumer price data, due at 13:30 GMT (08:30 US Eastern time) on Thursday. A soft core reading would support the view that markets have done some of the Fed's work. A hot one would strengthen the case for back-to-back hikes starting in January, which futures currently price at around 77%.
+
+Federal Reserve Chair Warsh
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-10 00:00 UTC] Japan wholesale prices jump 7.7%, matching the year's high as power and fuel costs surge
+URL: https://investinglive.com/central-banks/japan-wholesale-prices-jump-7-7-matching-the-year-s-high-as-power-and-fuel-costs-surge/
+Tags: BOJ
+--------------------------------------------------------------------------------
+Summary
+
+Japan's wholesale prices rose 7.7% y/y in November, above the 7.2% forecast and matching this year's high. Electricity, gas and fuel drove the gain, and yen-based import prices jumped 28%, adding pressure ahead of next week's Bank of Japan meeting.
+
+The beat strengthens the case for a BOJ hike next week, which economists already fully expect, and may push markets toward pricing a faster pace in 2027. That would support the yen at the margin, though the dollar's yield advantage after the Fed's hike limits how far it can rally. Japanese government bond yields have room to drift higher if the hiking cycle looks longer. The data underlines Japan's exposure to the oil and gas shock: as long as crude and LNG prices stay elevated, import costs and wholesale inflation stay high. Rising energy prices remain the main channel through which geopolitical risk reaches the Japanese economy.
+
+Energy pushed Japan's wholesale inflation back to its 2026 high in November, handing the BOJ fresh justification for next week's expected hike.
+
+Japan's November CGPI rose 7.7% y/y, against a 7.2% forecast and a revised 7.4% in October, matching this year's high from July and August
+
+On the month, prices rose 0.6%, against a 0.4% forecast
+
+Electricity, gas and water contributed nearly 0.5 percentage points of the monthly gain and are up 22% y/y
+
+Yen-based import prices rose 28% y/y, with petroleum, coal and natural gas up about 65%
+
+Copper-led falls in nonferrous metals were the main offset
+
+Japan's wholesale inflation picked up again in November, adding to the case for a Bank of Japan rate hike next week and showing how much of the pressure is coming from energy.
+
+The corporate goods price index, which tracks the prices companies charge each other for goods, rose 7.7% from a year earlier, according to preliminary Bank of Japan data released on Thursday. That was well above the median forecast of 7.2% in a Reuters poll and up from a revised 7.4% in October. It matches the 7.7% annual pace recorded in July and August, the fastest this year. On the month, prices rose 0.6%, ahead of expectations of 0.4%, after a 1.0% jump in October.
+
+Energy did most of the work. Electricity, gas and water accounted for nearly half a percentage point of the monthly gain. Prices in that group rose 7.5% on the month and 22% from a year earlier. Petroleum and coal products added more, rising about 20% year on year. The main offset came from nonferrous metals, where a slide in copper prices pulled the category down almost 5% on the month.
+
+The pressure starts at the border. Import prices in yen terms rose 2.7% on the month and 28% from a year earlier, with crude oil, liquefied natural gas and naphtha behind most of the increase. Yen-based import prices for petroleum, coal and natural gas were up about 65% from a year earlier. Measured in contract currencies, import prices were up nearly 24%. That shows higher global energy prices, not just the weak yen, are doing most of the damage. The yen weakened slightly against the dollar during the month, adding a little extra cost.
+
+For the BOJ, the figures strengthen the argument that cost pressures are broad and persistent enough to justify further tightening. All 70 economists in a Reuters poll released this week expect the central bank to raise its policy rate by a quarter point to 1.5% at its December 17-18 meeting. Wholesale costs tend to feed through to consumer prices with a lag, so a 7.7% pace in business-to-business prices keeps upward pressure on the consumer inflation the BOJ targets.
+
+The data also matters for the yen. A weaker currency raises import costs further, which is one reason the BOJ has been hiking once a quarter. With the yen trading above 160 per dollar, the risk is that energy costs and currency weakness keep reinforcing each other. The next CGPI report is due on January 14.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-10 00:26 UTC] PBOC is expected to set the USD/CNY reference rate at 6.6665 – Reuters estimate
+URL: https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6665-reuters-estimate/
+Tags: CNY, CNH, pboc
+--------------------------------------------------------------------------------
+Summary
+
+PBOC CNY reference rate setting for the trading session ahead.
+
+The People’s Bank of China is due to set the daily USD/CNY reference rate at around 0115 GMT (2115 US Eastern time), a fixing that remains one of the most closely watched signals in Asian foreign exchange markets.
+
+China operates a managed floating exchange rate system, under which the renminbi (yuan) is allowed to trade within a prescribed band around a central reference rate, or midpoint, set each trading day by the PBOC. The current trading band permits the currency to move plus or minus 2% from the official midpoint during onshore trading hours.
+
+Each morning, the PBOC determines the midpoint based on a range of inputs. These include the previous day’s closing price, movements in major currencies, particularly the US dollar, broader international FX conditions, and domestic economic considerations such as capital flows, growth momentum and financial stability objectives. The midpoint is not a purely mechanical calculation, allowing policymakers discretion to guide market expectations.
+
+Once the midpoint is announced, onshore USD/CNY is free to trade within the allowable band. If market pressures push the yuan toward either edge of that range, the central bank may step in to smooth volatility. Intervention can take the form of direct buying or selling of yuan, adjustments to liquidity conditions, or guidance through state-owned banks.
+
+As a result, the daily fixing is often interpreted as a policy signal rather than just a technical reference point. A stronger-than-expected CNY midpoint is typically read as a sign the PBOC is leaning against depreciation pressure, while a weaker fixing for the CNY can indicate tolerance for a softer currency, often in response to dollar strength or domestic economic headwinds.
+
+In periods of heightened global volatility, such as shifts in US rate expectations, trade tensions or capital flow pressures, the fixing takes on added significance. For investors, it provides insight into Beijing’s currency priorities, balancing competitiveness, capital stability and financial market confidence.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-10 01:17 UTC] PBOC sets USD/ CNY mid-point today at 6.7053 (vs. estimate at 6.6665)
+URL: https://investinglive.com/central-banks/pboc-sets-usd-cny-mid-point-today-at-6-7053-vs-estimate-at-6-6665/
+Tags: CNY, CNH, pboc
+--------------------------------------------------------------------------------
+Summary
+
+PBOC CNY reference rate setting for the trading session ahead.
+
+The PBOC allows the yuan to fluctuate within a +/- 2% range, around this reference rate. Morehereon this.
+
+People's Bank of China injected 244.5 billion yuan of overnight reverse repurchase operations
+
+242.5 billion yuan of overnight reverse repos maturing
+
+net injection was 2 billion yuan.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-10 09:16 UTC] SNB chair Schlegel doesn't seem to be in a hurry to move away from zero interest rates
+URL: https://investinglive.com/central-banks/snb-chair-schlegel-doesn-t-seem-to-be-in-a-hurry-to-move-away-from-zero-interest-rates/
+Tags: SNB, CHF, Inflation
+--------------------------------------------------------------------------------
+Summary
+
+The Swiss central bank sees little urgency to reconsider its monetary policy stance despite rising inflation
+
+Inflation has risen further in recent months
+
+But medium-term inflationary pressures have only risen slightly
+
+Closely monitoring the inflation situation, including potential second-round effects
+
+Will not hesitate to adjust policy if necessary to ensure price stability
+
+Inflation outlook has hardly changed since September
+
+Conditional inflation forecast remains within the 0% to 2% target range
+
+Monetary conditions have also hardly changed since the last meeting
+
+There isn't much in Schlegel's remarks to suggest that the SNB is looking to move away from its zero interest rate policy anytime soon.
+
+While inflation has picked up just a little in Switzerland, the key takeaway is that policymakers are still seeing very little change in the medium-term inflation outlook. In other words, they aren't convinced that the recent rise in prices will translate into a more persistent inflation problem.
+
+In that regard, Schlegel at least makes mention to be on the look out for second-round effects. Essentially, the concern is whether higher energy costs could eventually feed through to wages and the prices of other goods and services. Thus, making inflation more difficult to contain.
+
+But until there is clearer evidence of that happening, there isn't much incentive for the SNB to get ahead of itself in tightening monetary policy. The latest inflation projections also remain comfortably within its price stability range after all.
+
+It would seem that Schlegel is implictly saying that the burden of proof remains on the inflation data to convince the SNB that zero interest rates are no longer appropriate.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-10 08:30 UTC] SNB leaves policy rate unchanged at 0% in December meeting, as widely expected
+URL: https://investinglive.com/central-banks/snb-leaves-policy-rate-unchanged-at-0-in-december-meeting-as-widely-expected/
+Tags: SNB, CHF, Inflation, interest rates
+--------------------------------------------------------------------------------
+Summary
+
+The Swiss central bank continues with its zero-interest rate policy setting to round off the year
+
+Key policy rate 0%, as expected
+
+Inflation has risen further in recent months due to higher energy prices
+
+But at the same time, there are initial signs of broader inflation dynamics
+
+However, medium-term inflationary pressure has increased only slightly so far
+
+SNB anticipates that growth in the global economy will be moderate over the coming quarters
+
+Inflation is likely to remain elevated for some time
+
+Will not hesitate to adjust its monetary policy if necessary
+
+Also willing to be active in the foreign exchange market as necessary to ensure appropriate monetary conditions
+
+SNB sees 2026 inflation at 0.7% (unchanged)
+
+SNB sees 2027 inflation at 0.9% (previously 0.8%)
+
+SNB sees 2028 inflation at 0.9% (previously 0.8%)
+
+SNB sees 2026 growth at 1.7% (previously 1.5 to 2%)
+
+SNB sees 2027 growth at 1.5% (unchanged)
+
+Well, the SNB sure doesn't seem to be in any hurry to adjust its policy stance. While the rest of the world has to battle the inflation monster,Switzerland still has to worry about deflationary pressures to some degree.
+
+And the fact that the franc has remained resilient over the past few months isn't helping in that respect. For some context, the strong currency has been acting as something of a natural inflation buffer over the years. And because of its relative strength, it makes imports cheaper and the SNB itself has acknowledged that the currency's appreciation slows inflation.
+
+Besides that, even with the SNB acknowledging early signs of broader inflation pressures, it still doesn't see inflation reaching 1% in any of the next two years. The mild upwards revision to their inflation forecasts suggests that perhaps there is not much urgency for the SNB to even pursue tighter monetary policy.
+
+The decision here fits with market expectations with traders having priced in roughly 82% odds of no change this meeting. However, there isn't much in the statement to encourage those who were holding out hope for a more hawkish shift in the SNB's policy stance. EUR/CHF has moved up on the decision here, trading to 0.9300 from around 0.9275 earlier in the day.
+
+For now, it would seem that the SNB appears more comfortable sitting at zero than trying to get ahead of any potential inflation problem.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-10 01:48 UTC] SNB preview: a hold at 0% expected, but 4 things could make it a hawkish one
+URL: https://investinglive.com/central-banks/snb-preview-a-hold-at-0-expected-but-4-things-could-make-it-a-hawkish-one/
+Tags: SNB
+--------------------------------------------------------------------------------
+Summary
+
+The SNB is expected to hold its 0% rate at 08:30 GMT (03:30 ET) on Thursday, but a few local forecasters see a hike. With inflation at 1.4%, a weak franc and the Fed and ECB tightening, watch for higher inflation forecasts and a firmer tone.
+
+The franc is the main channel. A hold with upgraded inflation forecasts and firmer language on second-round effects would likely support it and push EUR/CHF lower, while a dovish hold could extend its slide against the dollar. A surprise hike would trigger a sharp franc rally, given how few expect one. The widening rate gap with the Fed and ECB favours the dollar and euro against the franc over time, unless the SNB leans on its FX reserves to support the currency. Energy is the swing factor: most of Swiss inflation is imported via oil products, so any renewed jump in crude prices would strengthen the case for a 2027 hike.
+
+The SNB is expected to stay at zero on Thursday, but upgraded inflation forecasts and tougher language could make it the most hawkish hold in years.
+
+The SNB announces its decision at 08:30 GMT (03:30 ET) on Thursday, followed by a news conference
+
+Most economists, including UBS, Goldman Sachs, ING and Nomura, expect the policy rate to stay at 0%
+
+November inflation eased to 1.4%, above the SNB's 1.2% Q4 projection, with core at a 14-month high of 0.6%
+
+A few local forecasters expect a hike, citing the economy's strength
+
+The franc has weakened to a 20-month low against the dollar, adding to imported inflation
+
+Watch for inflation forecast upgrades, second-round-effects language, FX intervention signals and any pushback on 2027 hike pricing
+
+The Swiss National Bank announces its final policy decision of 2026 on Thursday at 08:30 GMT (03:30 US Eastern time), with a news conference to follow. Most economists expect the central bank, led by Chairman Martin Schlegel, to hold its policy rate at 0% for a sixth straight quarter, but this meeting is closer than most.
+
+Why a hold is the base case
+
+Swiss inflation remains within the SNB's 0% to 2% price stability range. Headline inflation eased to 1.4% in November from 1.5% in October, helped by cheaper petroleum products, while core inflation edged up to 0.6%. Most of the price pressure is imported: energy prices are up about 13% from a year earlier and import prices about 3%, while domestic prices have risen less than 1%.
+
+That's why the big banks are calling for no change. UBS, Goldman Sachs, ING and Nomura all expect a hold. ING sees rates on hold through 2027, and Nomura doesn't expect a hike until 2028.
+
+Why a hike isn't ruled out
+
+A few local forecasters expect a quarter-point hike, pointing to the economy's strength. Growth surged in the second quarter and kept expanding in the third, and headline inflation is running above the SNB's own fourth-quarter projection of 1.2%. With the Fed having just hiked and the ECB expected to follow next week, staying at zero would widen the gap between Swiss rates and those abroad for another quarter.
+
+Four things to watch
+
+The inflation forecast.The SNB is likely to raise its projections, which stood at 0.7% for 2026 and 0.8% for 2027 in September. How far it lifts the 2027 and 2028 figures will show how close it is to hiking.
+
+The tone on second-round effects.SNB officials have recently said they are watching closely for second-round effects, firmer language than in September. Stronger wording would point to a hike as early as March.
+
+The franc.The currency has weakened to a 20-month low against the dollar, which adds to imported inflation. Any sign the SNB is more willing to sell foreign currency to support the franc would amount to a quieter form of tightening.
+
+Market pricing for 2027.Markets have been betting on hikes in March and June. Whether the SNB pushes back on those bets or leaves them in place will move Swiss rates and the franc.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-10 03:46 UTC] Two more, then done: UOB lifts its Fed call to hikes in January and March 2027
+URL: https://investinglive.com/central-banks/two-more-then-done-uob-lifts-its-fed-call-to-hikes-in-january-and-march-2027/
+Tags: Fed
+--------------------------------------------------------------------------------
+Summary
+
+UOB now expects the Fed to hike in January and March 2027, lifting the upper bound to 4.75% before holding for the rest of the year. It says the hawkish dot plot outweighs Warsh's softer comments, with energy, tariffs and AI the key upside risks.
+
+UOB's revised call sits slightly ahead of market pricing, which fully reflects one hike by March and about a 41% chance of a second. If more forecasters follow, front-end Treasury yields have room to rise and the dollar stays supported, keeping pressure on Asian currencies, including the yen above 160. The "then hold" part of the call matters for longer-dated bonds, because a defined end to the cycle limits how far long-term yields need to rise. Tonight's US CPI is the immediate test: a firm core reading would push January odds toward fully priced and validate UOB's upgrade.
+
+---UOB has doubled its call for 2027 Fed hikes to two, in January and March, betting the dot plot matters more than Warsh's softer words, then sees a long pause.
+
+UOB now expects 25bp Fed hikes in January and March 2027, up from one in Q1, then a hold for the rest of 2027
+
+That would take the fed funds upper bound to 4.75% from 4.25%
+
+UOB says the hawkish SEP and dot plot outweigh the dovish parts of Warsh's press conference
+
+The Fed sees core PCE at 2.7% in 2027, with inflation back at 2% only in 2029, a path UOB calls long and persistent
+
+Futures imply about a 73% chance of a January hike, with one hike fully priced by March
+
+The key risks are persistent inflation from energy, tariffs or AI-related factors; the next FOMC decision is on January 27
+
+UOB has raised its forecast for US interest rates after Wednesday's Federal Reserve decision, and now expects two more hikes in early 2027 rather than one.
+
+In a note published on Thursday, UOB's head of research Suan Teck Kin and senior economist Alvin Liew said they now see quarter-point hikes in January and March 2027, followed by a hold for the rest of the year. That would take the upper bound of the fed funds target range to 4.75% from 4.25% now, where UOB expects it to stay through the fourth quarter of 2027. Before the meeting, the bank had pencilled in just one more hike, in the first quarter.
+
+Why UOB changed its call
+
+The Fed raised rates by a quarter point on Wednesday to a range of 4.00% to 4.25% in a unanimous 12-0 vote, its second hike this year. UOB said the hawkish projections and dot plot outweighed the softer parts of Chair Kevin Warsh's press conference. The bank doesn't expect a long series of hikes, but now sees more than one as likely.
+
+The Fed's own forecasts help explain why. Officials see core PCE inflation at 2.7% in 2027 and 2.3% in 2028, with both headline and core inflation not getting back to the 2% target until 2029, a path UOB described as long and persistent. The median dot puts the policy rate at about 4.6% at the end of 2027, implying roughly 50 basis points of hikes next year before cuts begin in 2028.
+
+Warsh's two sides
+
+UOB noted both hawkish and dovish signals from Warsh. On the hawkish side, he said the committee would deliver price stability, and described inflation as too high and corrosive for households. On the softer side, he said inflation wasn't getting worse and that long-term inflation expectations remain well anchored. He added that a dollar up nearly 5% on a trade-weighted basis since September has lowered import prices.
+
+What markets are pricing
+
+According to UOB, Fed funds futures on Thursday implied about a 73% chance of a hike in January. One hike is fully priced by March, with about a 41% chance of a second, and markets see a roughly 25% chance of a third hike by June. UOB's call therefore sits close to, but slightly ahead of, current market pricing.
+
+Risks and what comes next
+
+UOB flagged the risk of further tightening if inflation proves more persistent because of energy prices, tariffs or AI-related factors. The next Fed meeting is on January 26-27, with the decision due at 19:00 GMT (14:00 US Eastern time) on January 27. UOB noted the meeting may or may not include a press conference, a reminder of the uncertainty around Warsh's planned changes to Fed communications. Before then, Thursday's US consumer price data is the first big test of the case for a January move.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-10 01:02 UTC] Was that the Fed's last dot plot? 3 ways a Warsh rethink could change trading in 2027
+URL: https://investinglive.com/central-banks/was-that-the-fed-s-last-dot-plot-3-ways-a-warsh-rethink-could-change-trading-in-2027/
+Tags: Fed
+--------------------------------------------------------------------------------
+Summary
+
+Wednesday's Fed dot plot may be the last in its current form. The 2027 calendar lists no projection meetings and Warsh plans communication changes in 2027. BNP Paribas warns scrapping the dots could make markets react harder to each data release.
+
+If the dot plot goes, the Fed loses one of its main tools for steering rate expectations, and markets lose their clearest anchor for 2027 pricing. The likely result is more volatility in short-dated Treasury yields and the dollar around each inflation and jobs report, with more weight on individual Fed speakers. For now, Wednesday's median of two more hikes in 2027 remains the reference point, which may keep front-end pricing firm until new guidance arrives. Traders in FX and rates should expect bigger moves on data days in early 2027, particularly around the task force's January updates.
+
+The Fed's dot plot may have just made its final appearance, and if it goes without a replacement, every data release and every Fed speech will carry more weight in 2027.
+
+Wednesday's dot plot, showing two more hikes in 2027, may be the last in its current form
+
+Warsh has not submitted projections since becoming chair in May, and the 2027 calendar lists no projection meetings
+
+He expects changes to Fed communications in 2027, with task force updates starting in January
+
+BNP Paribas (info via Wall Street Journal,gated)  warned that scrapping the projections without a replacement would make inflation expectations harder to manage and markets more reactive to data
+
+Goldman Sachs economists said they would be surprised if the projections were scrapped entirely or immediately
+
+Data releases and Fed speeches are likely to carry more weight if the dots go
+
+The Federal Reserve's dot plot was front and centre on Wednesday, showing officials expect two more rate hikes in 2027. It may also have been the last one in its current form, which could change how markets trade the Fed next year.
+
+What the dot plot is
+
+Four times a year, Fed officials publish economic projections showing how each of them would set interest rates to meet the central bank's goals of low inflation and maximum employment, based on their own forecasts. The projections began in 2007, and in 2012 the Fed added the dot plot, a chart in which each dot marks one official's view of where rates should be at the end of each year. It has become one of the most closely watched charts in markets, because it offers a rough map of where policy is heading.
+
+Why it may be on the way out
+
+Chair Kevin Warsh has long been sceptical of the projections and hasn't taken part since becoming chair in May, though he did submit forecasts as a Fed governor between 2007 and 2011. He again submitted no dot on Wednesday. A task force he set up to review how the Fed communicates is due to report, and the Fed's 2027 meeting calendar, unlike previous ones, doesn't say which meetings will include projections. At his press conference, Warsh said he expects changes to Fed communications in 2027, with updates from the task force starting in January. He has also said that any changes the task forces recommend will be up to the full committee.
+
+Ahead of the meeting, The Wall Street Journal reported that BNP Paribas saw a strong possibility Warsh would announce the end of the projections. That didn't happen. Goldman Sachs economists said they would be surprised if the projections were scrapped entirely or immediately.
+
+Three ways trading could change
+
+First, each data release would matter more. BNP Paribas warned that scrapping the projections without a replacement would leave investors reacting more sharply to every new economic report. Thursday's US inflation data shows how much weight single releases already carry.
+
+Second, Fed speeches would carry more weight. Without the dots, investors would rely more on what individual officials say, and markets could move more on comments from voting members and the chair.
+
+Third, rate expectations would have less of an anchor. BNP Paribas also said dropping the projections would make it harder for the Fed to manage the public's inflation expectations. That could mean more volatility in short-term Treasury yields and the dollar, particularly around data days.
+
+What to watch
+
+The key dates are the task force's updates from January and the March meeting, which has included projections in past years. Until the Fed says otherwise, traders should treat Wednesday's dots, with their median of two more hikes in 2027, as the last firm guide they may get for some time.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-09 23:48 UTC] Why Hong Kong just hiked to 4.50%: 5 things traders need to know about the HKD peg
+URL: https://investinglive.com/central-banks/why-hong-kong-just-hiked-to-4-50-5-things-traders-need-to-know-about-the-hkd-peg/
+Tags: Fed
+--------------------------------------------------------------------------------
+Summary
+
+The HKMA raised its base rate 25bp to 4.50% on Thursday, matching the Fed as the HKD peg requires. Hong Kong's interbank rates still sit well below US rates, so watch USD/HKD near 7.85, HIBOR and whether banks finally move their prime rates.
+
+The hike itself won't move markets, since it's set by formula. The pressure point is the gap between Hong Kong's interbank rates and US rates, which keeps the carry trade attractive and pushes USD/HKD toward the 7.85 weak side of the band. Any HKMA intervention there would drain liquidity and lift HIBOR, which tends to weigh on Hong Kong property developers and other rate-sensitive stocks, while banks can benefit from wider lending margins. A decision by the major banks to raise their prime rates would pass the hike straight on to borrowers. With the Fed signalling two more hikes in 2027, Hong Kong's rate path is now tied to US inflation data.
+
+Hong Kong's rate hike was automatic, but the real story for traders is the gap between HIBOR and US rates and what happens if the Hong Kong dollar is pushed to the 7.85 limit.
+
+The HKMA raised its base rate by 25bp to 4.50%, following the Fed's hike to 4.00% to 4.25%
+
+The base rate is set by formula, at 50bp above the Fed's lower bound, to support the USD/HKD peg in its 7.75 to 7.85 band
+
+The base rate mainly prices the HKMA's Discount Window; most mortgages follow HIBOR, and banks set their own prime rates
+
+HIBOR has been running well below US rates, encouraging carry trades that push USD/HKD toward 7.85
+
+Major banks kept their prime rates unchanged after the September hike; whether they move this time is the key decision for borrowers
+
+If the Fed delivers two more hikes in 2027, the formula would take Hong Kong's base rate to 5.00%
+
+The Hong Kong Monetary Authority raised its base rate by 25 basis points to 4.50% on Thursday, hours after the US Federal Reserve lifted its target range to 4.00% to 4.25%. The move was expected. Hong Kong doesn't set interest rates the way most central banks do: it follows the Fed, because the Hong Kong dollar is tied to the US dollar. Here are five things traders should know.
+
+1. The hike is automatic
+
+The Hong Kong dollar has been pegged to the US dollar since 1983, under the Linked Exchange Rate System. The HKMA guarantees to keep USD/HKD between 7.75 and 7.85, and to make that credible, Hong Kong's interest rates must broadly track US rates. The base rate is set by formula: 50 basis points above the lower end of the Fed's target range, or a HIBOR-based average if that is higher. With the Fed's lower bound now at 4.00%, the base rate moves to 4.50%. This is the second hike this year, after September's move to 4.25%.
+
+Hong Kong's base rate is tied to the Fed by formula, and the HKMA defends the 7.75 to 7.85 band by adjusting banking system liquidity.
+
+2. The base rate isn't what most people pay
+
+The base rate mainly sets the cost of borrowing from the HKMA's Discount Window, a backstop facility for banks. Households and companies pay rates linked either to HIBOR, the rate at which banks lend Hong Kong dollars to each other, or to each bank's own prime rate. Around nine in ten new mortgages are priced off HIBOR.
+
+3. HIBOR is the number to watch
+
+Hong Kong's interbank rates have been running well below US rates. On December 8, overnight HIBOR stood at 2.75% and one-month HIBOR at around 3.6%, against a US policy range of 3.75% to 4.00% at the time. That gap encourages a carry trade: borrow cheap Hong Kong dollars, sell them and hold higher-yielding US dollars.
+
+4. Carry pressure pushes USD/HKD toward 7.85
+
+Selling Hong Kong dollars weakens the currency toward 7.85, the weak side of the band. If it gets there, the HKMA must buy Hong Kong dollars and sell US dollars. That drains cash from the banking system, pushing HIBOR up toward US rates and closing the gap. For traders, the signs to watch are USD/HKD trading near 7.85, HKMA intervention announcements and a shrinking aggregate balance, the measure of interbank liquidity. When HIBOR jumps, it can move Hong Kong property and bank shares quickly.
+
+5. Banks have held their prime rates
+
+When the HKMA hiked in September, the major banks kept their prime rates unchanged, and HSBC's has been 5.00% since October 2025. Whether the big lenders move this time is the decision that would reach most borrowers directly, so watch for announcements from HSBC, Bank of China (Hong Kong) and Standard Chartered.
+
+What comes next
+
+The Fed's new projections point to two more quarter-point hikes in 2027. If the Fed delivers both, the formula would take Hong Kong's base rate to 5.00%. The next test is US inflation data, due at 13:30 GMT (08:30 US Eastern time) on Thursday. A hot reading would raise the odds of a January Fed hike, and with it the next Hong Kong move.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
