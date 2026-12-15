@@ -84,3 +84,109 @@ net drain of 737.5 billion yuan
 Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
 ================================================================================
 
+================================================================================
+[2026-12-15 19:23 UTC] Bank of Canada's Macklem warns AI's "leverage on leverage" could turn a tech correction into something bigger
+URL: https://investinglive.com/central-banks/bank-of-canada-s-macklem-warns-ai-s-leverage-on-leverage-could-turn-a-tech-correction-into-something-bigger/
+Tags: BOC, Nasdaq
+--------------------------------------------------------------------------------
+Summary
+
+Bank of Canada's Macklem highlights off-balance-sheet obligations as a risk in the AI buildout
+
+Vulnerabilities in AI financing could amplify a market correction
+
+Increasing interconnections mean a sharper correction could travel well beyond tech stocks
+
+AI projects increasingly rely on debt and long-term commitments, which raises the prospect of leverage on leverage
+
+Tech companies' obligations increasingly sit off the balance sheet
+
+AI is amplifying market and operational risks, especially cyber risks
+
+Direct exposure of Canadian banks to AI is modest but is growing quickly
+
+AI is not having a major impact on inflation
+
+We are not yet seeing economy-wide gains in productivity linked to AI
+
+Macklem today is speaking as a financial-stability regulator, not a rate-setter, and that's a notable contrast with the Fed's AI framing. Daly and Hammack treat the AI boom mainly as a demand and inflation story with productivity upside. Macklem plays down both channels. He sees no major inflation impact and no economy-wide productivity gains yet, and he focuses on how the buildout is being financed. "Leverage on leverage" and off-balance-sheet obligations are the language of 2007-era plumbing worries. They suggest the BOC sees AI capex shifting from equity-funded to debt-funded, with long-dated commitments that are hard to unwind if valuations correct. The contagion point is the key escalation. A correction wouldn't stay contained to tech because the financing chains now run through credit markets and, increasingly, through banks. Canadian bank exposure is still small, but he calls it fast-growing, which is a warning shot.
+
+On the FX side, I see this as the major risk for the US dollar this year, especially with BofA today's calling 'long dollar' the most-crowded trade in its fund manager survey.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-15 18:17 UTC] Fed's Williams: 'Some further tightening' of monetary policy likely in 2027
+URL: https://investinglive.com/central-banks/fed-s-williams-some-further-tightening-of-monetary-policy-likely-in-2027/
+Tags: Fed
+--------------------------------------------------------------------------------
+Summary
+
+Comments from the President of the New York Fed
+
+'Some further tightening' of monetary policy likely in 2027
+
+Fed must get inflation to 2%, rate hikes will help that happen
+
+Economy is strong, labor market is solid
+
+Inflation expectations are well anchored
+
+US growth this year likely to be 2.75%-3%
+
+Disinflation in core services has stalled
+
+US economy likely to grow 2.5% in 2027
+
+Expects inflation to ease in future, ebb to 2% in 2029
+
+Expects to see 2.5% inflation in 2027
+
+Sees jobless rate ebbing to 3.75% over next couple of years
+
+'Some further tightening' of US monetary policy likely
+
+Compared with his November remarks, he has moved toward the hawks. A month ago, Williams said policy was "well positioned" and forecast 2% inflation in 2028. Now he's calling for "some further tightening" in 2027, and the return to target has slipped a full year to 2029. Every forecast has moved the hawkish way. He raised growth from 2%-2.25% to 2.75%-3% this year and 2.5% next, and he now sees unemployment heading to 3.75% instead of 4%. He also concedes that core services disinflation has stalled, which echoes Daly's stickiness warning.
+
+Bowman looks increasingly isolated as is likely the one penciling in 50 bps in easing in 2027. All the other dots showed two or three hikes and the risk is that 2027 pricing still isn't steep enough, though today's PPI offered some relief.
+
+I don't see these as market-moving comments because it was all baked into the dot plot, but the shift erodes Williams' forecasting credibility.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
+================================================================================
+[2026-12-15 05:37 UTC] The central bank bonanza rolls on with BOE, ECB and BOJ up next this week
+URL: https://investinglive.com/central-banks/the-central-bank-bonanza-rolls-on-with-boe-ecb-and-boj-up-next-this-week/
+Tags: interest rates, BOE, ECB, BOJ, market overview
+--------------------------------------------------------------------------------
+Summary
+
+We should see three more rate hikes before the curtain falls on 2026
+
+We're not quite done for the year yet even after last week's central bank feast. There is still quite a bit left on the menu this week before we wind down for the holidays. The BOE and ECB will be in focus on Thursday before the BOJ takes centre stage on Friday.
+
+Let's dive straight into it and see how markets are pricing in things currently:
+
+BOE:~80% odds of a 25 bps rate hike; ~61 bps of rate hikes through June 2027
+
+ECB:A 25 bps rate hike is fully priced in; ~47 bps of rate hikes through June 2027
+
+BOJ:~85% odds of a 25 bps rate hike; ~51 bps of rate hikes through June 2027
+
+A rate hike seems almost likely this week for all three major central banks but the more interesting proposition will be what comes next. In all three cases, traders are more or less seeing at least one more 25 bps rate hike in the first half of next year.
+
+For theBOE, traders are pricing in a relatively aggressive tightening path despite the UK economy showing signs of losing momentum. As such, the bank rate vote split on Thursday will be a crucial element to watch out for. A more closely contested decision could see traders pare back on rate hike expectations for next year, leaving the pound vulnerable.
+
+Meanwhile, theECBdecision this week should arguably be a non-event at this point. All eyes will turn to the latest economic projections and Lagarde's press conference. It will be interesting to see how they take to the latest retreat in oil prices and how that affects the language in terms of policy guidance. Any suggestion that policymakers are comfortable in waiting longer before raising rates again could dampen the mood in the euro further.
+
+Then, there's theBOJ. With USD/JPY hovering just below the 162 level currently, there's a lot on the line here. At this stage, a rate hike alone might not be enough to offer the yen much reprieve. The question is whether Ueda will signal a greater willingness to pick up the pace of tightening next year, especially with intervention risks still hanging over the currency pair. My guess is that he will not though, and instead choose to play things safe in typical BOJ fashion.
+
+As such, expect traders to stay on high intervention alert before the weekend if the yen fails to find any reprieve from the BOJ decision.
+
+And as markets start to wind down for the holidays, just be wary of potentially thinner liquidity conditions that could make for some outsized market reactions. That will especially be the case in the coming two weeks.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
