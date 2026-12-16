@@ -236,3 +236,49 @@ net drain of 128 billion yuan
 Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
 ================================================================================
 
+================================================================================
+[2026-12-16 14:02 UTC] Fed's Bowman: Process of lower inflation has stalled over the past two years
+URL: https://investinglive.com/central-banks/fed-s-bowman-process-of-lower-inflation-has-stalled-over-the-past-two-years/
+Tags: Fed
+--------------------------------------------------------------------------------
+Summary
+
+Comments from Fed Governor Michelle Bowman
+
+Bowman was the odds-on favourite for the person who pencilled in two rate cuts in the 2027 dots but it doesn't sound like she's the culprit in these comments.
+
+Financial conditions have tightened significantly recently
+
+Process of lower inflation has stalled over past two years, recent increases due to energy costs and AI buildout
+
+Expect core PCE to moderate next year as special factors unwind, wage gains present little risk
+
+If energy prices continue to fall, inflation could return to 2% goal soon after
+
+Focused more on upward risks to inflation with labor market outlook improved
+
+Focusing too much on latest data gives us an inherently backward-looking view, need a forward-looking approach to policy
+
+Sees risks to economic outlook and financial stability from data-center buildout
+
+Prepared to adjust views on appropriate policy path as conditions require
+
+Data-center investment returns seem centered on a few large firms, some of which have governance questions which will pose additional risk
+
+Inflation pressures from tech buildout seem to persist despite early signs of slowing
+
+Data-center buildout likely affected by increased regulation, delays from public concern and local opposition
+
+Complex and circular financing of data-center buildout makes it harder to assess risk
+
+Concerned about cyber risks from AI
+
+See conditions in energy markets, durability of AI buildout momentum as particularly important
+
+Expects AI adoption to raise productivity, lower inflation pressures
+
+She now says she's focused more on upside inflation risks because the labor outlook has improved, a concession from the "not tight" framing she used in November. The rest of the speech still builds the case for patience. Financial conditions have tightened "significantly," wages pose little risk, core PCE should moderate as special factors unwind, and falling energy prices could bring inflation back to 2% soon after. Her criticism of backward-looking, data-driven policy is aimed at colleagues reacting to stalled services disinflation. The newer element is financial stability. Her warnings about circular data-center financing and returns concentrated in a few firms with governance questions closely echo Macklem's warning yesterday. Williams now sees 2% only in 2029, but Bowman is arguing that the AI cycle could cool inflation on its own, or break. I tend to agree with her on that.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+================================================================================
+
