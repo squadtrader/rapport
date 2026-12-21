@@ -1,0 +1,148 @@
+================================================================================
+[2026-12-21 02:32 UTC] BOJ's quarterly hiking path to continue: Goldman sees 1.75% in March, 2% by June
+URL: https://investinglive.com/central-banks/boj-s-quarterly-hiking-path-to-continue-goldman-sees-1-75-in-march-2-by-june/
+Tags: BOJ, Bonds, JPY
+--------------------------------------------------------------------------------
+Summary
+
+Goldman Sachs expects the BOJ to hike again in March and June 2027 after Friday's rise to 1.5%, extending a roughly quarterly pace and lifting rates to 2%. It sees a January move as unlikely, even as the Fed is expected to hike that month.
+
+A steady quarterly BOJ path gives the yen limited near-term support, because the Fed is also tightening and the rate gap stays wide. Ruling out January removes one potential yen catalyst, which leaves USD/JPY sensitive to US data and to any warnings from Tokyo about currency moves. Higher Japanese rates keep upward pressure on JGB yields, particularly at the short end. A faster-than-expected yen slide is the main risk that could bring the next hike forward.
+
+The BOJ has settled into a hike-a-quarter rhythm, and Goldman expects it to hold that beat into 2027, though with the Fed tightening too, steady steps may not be enough to rescue the yen.
+
+Goldman Sachs expects the BOJ to raise rates again in March 2027 and once more in June
+
+That would take the policy rate to 1.75% and then 2%
+
+The BOJ hiked to 1.5% on Friday in a 7-2 vote, its highest level since 1995, effective Monday
+
+Hikes in June, September and December point to a roughly quarterly pace
+
+Goldman sees a January move as unlikely given the high bar for back-to-back hikes, while markets expect the Fed to hike that month
+
+The dollar rose back above 161 yen during Governor Ueda's press conference
+
+The Bank of Japan's quarterly pattern of rate hikes looks set to continue into 2027, with Goldman Sachs now expecting the next increase in March and another in June. That would take the policy rate to 1.75% in March and 2% by mid-year, levels Japan has not seen since the mid-1990s.
+
+Goldman Sachs economist Tomohiro Ota said the message from Governor Kazuo Ueda's press conference after Friday's hike was that the BOJ intends to keep raising rates until underlying inflation is anchored around its 2% target. The bank raised its policy rate by a quarter point to 1.5% on Friday, its highest level since 1995, in a 7-2 vote. The new rate takes effect on Monday.
+
+The timing in Goldman's forecast fits a clear rhythm. The BOJ raised rates in June, September and now December, roughly one move a quarter, after lifting them to 0.75% in December 2025. A March hike, followed by June, would extend that pattern for another two quarters.
+
+Goldman sees little chance of a move at the January meeting. Ota said the conditions for back-to-back increases remain demanding, so the BOJ is more likely to wait and assess data, including early signs from the spring wage talks, before acting again. That contrasts with the US, where markets expect the Federal Reserve's next hike as soon as January.
+
+Ueda himself declined to say when the next move would come, telling reporters the board will judge economic, price and financial conditions at each meeting. Two board members, Toichiro Asada and Ayano Sato, voted against Friday's hike, preferring to pause and study the effects of earlier increases. Their dissent is a reminder that support for a steady pace is not unanimous.
+
+The yen is the complicating factor. Despite a 31-year high in Japanese rates, the dollar rose back above 161 yen during Ueda's press conference, as the gap with US rates remains wide while the Fed is also tightening. A predictable, quarterly BOJ path may do little to narrow that gap quickly, which keeps the risk of Japanese currency intervention in play if the yen weakens much further.
+
+For markets, the key signposts are the outcome of spring wage negotiations, the pace of inflation and the yen. A sharper slide in the currency could pull the next hike forward, while signs that higher rates are hurting growth would strengthen the case of the board members who want to pause.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+
+Comments
+================================================================================
+
+================================================================================
+[2026-12-21 01:30 UTC] China holds lending rates for 19th month, but the overnight rate is now the one to watch
+URL: https://investinglive.com/central-banks/china-holds-lending-rates-for-19th-month-but-the-overnight-rate-is-now-the-one-to-watch/
+Tags: pboc, Bonds, China Stock Market, CNH, CNY
+--------------------------------------------------------------------------------
+Summary
+
+China held its one-year LPR at 3.00% and five-year LPR at 3.50% for a 19th month, as expected. The PBOC's new 1.25% overnight rate is now its main policy signal, and with the Fed hiking and Beijing eyeing a firmer yuan, cuts look distant.
+
+The hold was fully expected and had little direct effect on markets. For traders, the more important gauge is now the PBOC's 1.25% overnight rate and the interbank DR001 rate it targets, since any easing is likely to show up there before it reaches the LPR. With the Fed tightening, a Chinese rate cut would widen the yield gap and pressure the yuan, which Beijing says it wants to see rise in an orderly way. That leaves fiscal spending and state share buying to do the heavy lifting for equities and property.
+
+China's lending benchmarks have not moved for 19 months, but the real policy lever is now the PBOC's new overnight rate, and with the Fed hiking and the yuan in focus, Beijing is leaving it alone and leaning on fiscal support instead.
+
+China held its one-year LPR at 3.00% and its five-year LPR at 3.50%, the 19th straight month without a change
+
+All 26 market participants surveyed had expected the hold
+
+The one-year rate underpins most loans, and the five-year rate is the reference for mortgages
+
+Since November 2, the PBOC's main policy rate has been a 1.25% overnight reverse repo rate, replacing the seven-day rate
+
+The PBOC presented the switch as a technical change, not a rate cut, and the LPR has not moved since
+
+Thin bank margins, Fed rate hikes and a desire for a steady to firmer yuan argue against cuts
+
+China left its benchmark lending rates unchanged on Monday for the 19th month in a row, as expected. The one-year loan prime rate (LPR) stayed at 3.00% and the five-year LPR at 3.50%, with all 26 market participants in a Reuters survey last week predicting no change. The rates were published at 01:00 GMT (20:00 ET on Sunday). The hold is less telling than it once was, though, because the real signal on Chinese monetary policy now comes from a different rate.
+
+What is the loan prime rate?
+
+The LPR is China's main reference rate for bank lending. Each month, 20 designated commercial banks submit the rates they would charge their most creditworthy customers, and the People's Bank of China (PBOC) calculates the benchmark from those quotes. Banks then price most loans as a spread above or below it.
+
+There are two versions. The one-year LPR underpins most new and outstanding loans to businesses and households. The five-year LPR is the reference for mortgages, which makes it the key rate for China's property market.
+
+Where the policy signal comes from now
+
+The LPR is the rate borrowers pay, but it is not the rate the PBOC uses to steer the economy. That job belongs to the central bank's main policy rate, and on 2 November the PBOC switched that anchor from the seven-day reverse repo rate to a new overnight reverse repo rate, set at 1.25%. It now runs overnight operations every working day, bringing its framework closer to the Federal Reserve's and other major central banks, which also target overnight rates.
+
+The overnight rate sits below the seven-day rate of 1.40%, but the PBOC presented the switch as a technical change to improve control over short-term funding costs, not as a rate cut. The LPR's 3.00% hold in November and December fits that message. For traders, the overnight rate and the interbank overnight repo rate it targets, known as DR001, are now the numbers to watch. The LPR tends to follow policy changes rather than lead them.
+
+Why no cut?
+
+Beijing has repeatedly promised "moderately loose" monetary policy, including interest rate cuts, and the economy could use the help. Chinese stocks are in a bear market and officials are leaning on state-backed funds to steady prices.
+
+Several constraints are in play. Chinese banks' profit margins on lending are already thin, and lower rates would squeeze them further. The PBOC has also tended to prefer other tools, such as cutting the amount of cash banks must hold in reserve or offering targeted cheap loans.
+
+The currency matters too. The US Federal Reserve raised rates on December 9, widening the gap between US and Chinese interest rates. Cutting Chinese rates now would widen it further and could weigh on the yuan, just as a senior Chinese policymaker said on Monday that an orderly yuan appreciation would benefit the economy.
+
+What to watch
+
+A cut to the 1.25% overnight rate would be the clearest sign of monetary easing, and it would likely feed through to the LPR at a later fixing. A cut to bank reserve requirements would signal easing through other channels. Any move in the five-year LPR on its own would be aimed squarely at the housing market. Until then, Beijing appears to be relying on fiscal spending, which officials have said will be more proactive in 2027, and on state buying of shares rather than cheaper money.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+
+Comments
+================================================================================
+
+================================================================================
+[2026-12-21 00:19 UTC] PBOC is expected to set the USD/CNY reference rate at 6.7104 – Reuters estimate
+URL: https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-7104-reuters-estimate/
+Tags: CNY, CNH, pboc
+--------------------------------------------------------------------------------
+Summary
+
+PBOC CNY reference rate setting for the trading session ahead.
+
+The People’s Bank of China is due to set the daily USD/CNY reference rate at around 0115 GMT (2115 US Eastern time), a fixing that remains one of the most closely watched signals in Asian foreign exchange markets.
+
+China operates a managed floating exchange rate system, under which the renminbi (yuan) is allowed to trade within a prescribed band around a central reference rate, or midpoint, set each trading day by the PBOC. The current trading band permits the currency to move plus or minus 2% from the official midpoint during onshore trading hours.
+
+Each morning, the PBOC determines the midpoint based on a range of inputs. These include the previous day’s closing price, movements in major currencies, particularly the US dollar, broader international FX conditions, and domestic economic considerations such as capital flows, growth momentum and financial stability objectives. The midpoint is not a purely mechanical calculation, allowing policymakers discretion to guide market expectations.
+
+Once the midpoint is announced, onshore USD/CNY is free to trade within the allowable band. If market pressures push the yuan toward either edge of that range, the central bank may step in to smooth volatility. Intervention can take the form of direct buying or selling of yuan, adjustments to liquidity conditions, or guidance through state-owned banks.
+
+As a result, the daily fixing is often interpreted as a policy signal rather than just a technical reference point. A stronger-than-expected CNY midpoint is typically read as a sign the PBOC is leaning against depreciation pressure, while a weaker fixing for the CNY can indicate tolerance for a softer currency, often in response to dollar strength or domestic economic headwinds.
+
+In periods of heightened global volatility, such as shifts in US rate expectations, trade tensions or capital flow pressures, the fixing takes on added significance. For investors, it provides insight into Beijing’s currency priorities, balancing competitiveness, capital stability and financial market confidence.
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+
+Comments
+================================================================================
+
+================================================================================
+[2026-12-21 01:18 UTC] PBOC sets USD/ CNY reference rate for today at 6.7083 (vs. estimate at 6.7104)
+URL: https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7083-vs-estimate-at-6-7104/
+Tags: CNY, CNH, pboc
+--------------------------------------------------------------------------------
+Summary
+
+PBOC CNY reference rate setting for the trading session ahead.
+
+The PBOC allows the yuan to fluctuate within a +/- 2% range, around this reference rate. Morehere.
+
+PBOC injects 396 billion yuan of overnight reverse repurchase operations, rate 1.25%
+
+246.5 billion yuan of overnight reverse repos mature today
+
+net injection of 149.5 billion yuan
+
+Your market education doesn't end here. Discover more insights and practical lessons in our investingLive video collection.
+
+Comments
+================================================================================
+
